@@ -1,13 +1,9 @@
-#My Band Name Generator Project
-print("Guten Tag Zusammen")
+# Write your code below this line 👇
+print("Hello"[4])
 
-input("which city did you grow up in?")
-name_of_the_city = input("which city did you grow up in?")
-print(len(name_of_the_city))
+len("Hello")
 
-input("what is your pet name?")
-name_of_my_pet = input("what is your pet name?")
-print(len(name_of_my_pet))
-
-
-print("Bonn " + "Cat")
+print(type("Hello"))
+print(type(1234.67))
+print(type(123_456_789))
+print(type(True))
